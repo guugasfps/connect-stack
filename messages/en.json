@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "title": "Connect Stack — Three packages. One delivery.",
+    "description": "Website, Google and WhatsApp connected for SMBs — fixed price, on-time delivery. One-time project via WhatsApp."
+  },
+  "nav": {
+    "packages": "Packages",
+    "method": "Method",
+    "faq": "FAQ",
+    "cta": "Chat on WhatsApp"
+  },
+  "hero": {
+    "brand": "Connect Stack",
+    "tagline": "Three packages. One delivery.",
+    "sub": "Website, Google and WhatsApp connected — fixed price, on-time delivery.",
+    "cta": "Chat on WhatsApp",
+    "ctaMessage": "Hi! I’d like to learn more about Connect Stack."
+  },
+  "problem": {
+    "eyebrow": "The problem",
+    "title": "Online, but disconnected",
+    "body": "You’re online, but the channels don’t talk: Instagram here, Google there, WhatsApp with no context, booking and Airbnb on their own. Customers get lost — and so do you."
+  },
+  "method": {
+    "eyebrow": "The method",
+    "title": "One delivery. Channels linked.",
+    "body": "Connect Stack links what matters in one project: clear presence, the right CTA, pages your business needs. No open-ended quotes. No delays.",
+    "points": {
+      "presence": {
+        "title": "Clear presence",
+        "body": "A site with your business identity, ready to convert."
+      },
+      "cta": {
+        "title": "The right CTA",
+        "body": "WhatsApp at the center — with context when the package includes it."
+      },
+      "pages": {
+        "title": "Useful pages",
+        "body": "Gallery, menu, tours, FAQ — whatever the briefing needs."
+      }
+    }
+  },
+  "packages": {
+    "eyebrow": "Packages",
+    "title": "Pick a scope. Close on WhatsApp.",
+    "body": "One-time project fee in BRL. Launch promo — same scope as the full price.",
+    "launchBadge": "Launch",
+    "feeNote": "One-time project · fixed price",
+    "cta": "I want this package",
+    "items": {
+      "basic": {
+        "name": "Connect",
+        "tier": "Basic",
+        "summary": "Website with WhatsApp CTA + Google Business.",
+        "includes": [
+          "One-page site (or focused home) with your brand identity",
+          "Primary CTA to WhatsApp",
+          "Google Business Profile setup / alignment",
+          "On-time delivery as agreed"
+        ],
+        "excludes": [
+          "Prefilled WhatsApp message",
+          "Extra pages",
+          "WhatsApp bot"
+        ],
+        "waMessage": "Hi! I want the Basic package at the launch price (BRL 200)."
+      },
+      "complete": {
+        "name": "Connect+",
+        "tier": "Complete",
+        "summary": "Everything in Basic + prefilled WhatsApp message + pages (gallery, menu, tours, FAQ…).",
+        "includes": [
+          "Everything in Basic",
+          "Prefilled WhatsApp message on CTA click",
+          "Additional pages (gallery, menu, tours, FAQ…)",
+          "Up to 4 extra pages in the suggested default"
+        ],
+        "excludes": [
+          "Unlimited pages",
+          "WhatsApp bot"
+        ],
+        "waMessage": "Hi! I want the Complete package at the launch price (BRL 490)."
+      },
+      "advanced": {
+        "name": "Connect Pro",
+        "tier": "Advanced",
+        "summary": "Everything in Complete + pages per briefing + WhatsApp bot.",
+        "includes": [
+          "Everything in Complete",
+          "Pages as agreed in the briefing and timeline",
+          "WhatsApp bot: first reply, menu/catalog, handoff to a person"
+        ],
+        "excludes": [
+          "Deep ERP/CRM integrations (unless agreed)",
+          "Paid ads",
+          "Ongoing social management"
+        ],
+        "waMessage": "Hi! I want the Advanced package at the launch price (BRL 990)."
+      }
+    },
+    "includesLabel": "Includes",
+    "excludesLabel": "Does not include"
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "Three steps. No surprises.",
+    "steps": {
+      "brief": {
+        "title": "Briefing",
+        "body": "We lock scope, pages and deadline on WhatsApp — before we start."
+      },
+      "build": {
+        "title": "On-time delivery",
+        "body": "We build and ship on the agreed date. On-time is non-negotiable."
+      },
+      "connect": {
+        "title": "Channels linked",
+        "body": "Website, Google and WhatsApp start talking — customers find the path."
+      }
+    }
+  },
+  "values": {
+    "eyebrow": "Brand",
+    "title": "What we don’t negotiate",
+    "missionLabel": "Mission",
+    "mission": "Connect SMBs’ digital presence in one clear, on-time delivery.",
+    "visionLabel": "Vision",
+    "vision": "Many connections across the international technology market.",
+    "items": {
+      "onTime": {
+        "title": "On time",
+        "body": "We never deliver late."
+      },
+      "direct": {
+        "title": "Direct",
+        "body": "No agency theatre. WhatsApp is the official channel."
+      },
+      "standard": {
+        "title": "High bar",
+        "body": "Professional UX, hosting and domain finish."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Straight answers",
+    "items": [
+      {
+        "q": "One-time project or subscription?",
+        "a": "One-time project, fixed price."
+      },
+      {
+        "q": "Do you miss deadlines?",
+        "a": "No. On-time is non-negotiable."
+      },
+      {
+        "q": "Do you have a portfolio?",
+        "a": "We’re early as a brand; the site sells method and packages — no invented cases."
+      },
+      {
+        "q": "Can the site ship in other languages?",
+        "a": "Ours ships in PT and EN; client sites on request."
+      },
+      {
+        "q": "Why is the price lower?",
+        "a": "Brand launch: same scope, promotional price for a limited time."
+      },
+      {
+        "q": "What does the Advanced WhatsApp bot do?",
+        "a": "It handles the first reply, sends menu/catalog, and hands off to a person at closing."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Ready to connect?",
+    "body": "Pick a package or ask for guidance — we lock scope and deadline on WhatsApp.",
+    "cta": "Open WhatsApp",
+    "ctaMessage": "Hi! I want to choose a Connect Stack package."
+  },
+  "footer": {
+    "tagline": "Three packages. One delivery.",
+    "contact": "WhatsApp",
+    "localeLabel": "Language",
+    "rights": "Connect Stack"
+  }
+}

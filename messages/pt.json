@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "title": "Connect Stack — Três pacotes. Uma entrega.",
+    "description": "Site, Google e WhatsApp conectados para PME — preço fechado, prazo cumprido. Projeto único via WhatsApp."
+  },
+  "nav": {
+    "packages": "Pacotes",
+    "method": "Método",
+    "faq": "FAQ",
+    "cta": "Falar no WhatsApp"
+  },
+  "hero": {
+    "brand": "Connect Stack",
+    "tagline": "Três pacotes. Uma entrega.",
+    "sub": "Site, Google e WhatsApp conectados — preço fechado, prazo cumprido.",
+    "cta": "Falar no WhatsApp",
+    "ctaMessage": "Olá! Quero saber mais sobre a Connect Stack."
+  },
+  "problem": {
+    "eyebrow": "O problema",
+    "title": "Online, mas desconectado",
+    "body": "Sua empresa até aparece online, mas os canais não conversam: Instagram de um lado, Google de outro, WhatsApp sem contexto, booking e Airbnb soltos. O cliente se perde — e você também."
+  },
+  "method": {
+    "eyebrow": "O método",
+    "title": "Uma entrega. Canais ligados.",
+    "body": "A Connect Stack liga o que importa num único projeto: presença clara, CTA certo, páginas que o negócio precisa. Sem orçamento infinito. Sem atraso.",
+    "points": {
+      "presence": {
+        "title": "Presença clara",
+        "body": "Site com identidade do negócio, pronto para converter."
+      },
+      "cta": {
+        "title": "CTA certo",
+        "body": "WhatsApp no centro — com contexto quando o pacote pede."
+      },
+      "pages": {
+        "title": "Páginas úteis",
+        "body": "Galeria, cardápio, passeios, FAQ — o que o briefing pedir."
+      }
+    }
+  },
+  "packages": {
+    "eyebrow": "Pacotes",
+    "title": "Escolha o escopo. Feche no WhatsApp.",
+    "body": "Projeto único, preço fechado em reais. Promo de lançamento com o mesmo escopo do preço cheio.",
+    "launchBadge": "Lançamento",
+    "feeNote": "Projeto único · preço fechado",
+    "cta": "Quero este pacote",
+    "items": {
+      "basic": {
+        "name": "Connect",
+        "tier": "Básico",
+        "summary": "Site com CTA para WhatsApp + Google Business.",
+        "includes": [
+          "Site one-page (ou home focada) com identidade do cliente",
+          "CTA principal para WhatsApp",
+          "Configuração / alinhamento de Google Business Profile",
+          "Entrega no prazo combinado"
+        ],
+        "excludes": [
+          "Mensagem pré-preenchida no WhatsApp",
+          "Páginas extras",
+          "Robô WhatsApp"
+        ],
+        "waMessage": "Olá! Quero o pacote Básico no preço de lançamento (R$ 200)."
+      },
+      "complete": {
+        "name": "Connect+",
+        "tier": "Completo",
+        "summary": "Tudo do Básico + mensagem pronta no WhatsApp + páginas (galeria, cardápio, passeios, FAQ…).",
+        "includes": [
+          "Tudo do Básico",
+          "Mensagem pronta ao clicar no CTA do WhatsApp",
+          "Páginas adicionais (galeria, cardápio, passeios, FAQ…)",
+          "Até 4 páginas extras no default sugerido"
+        ],
+        "excludes": [
+          "Páginas sem limite",
+          "Robô WhatsApp"
+        ],
+        "waMessage": "Olá! Quero o pacote Completo no preço de lançamento (R$ 490)."
+      },
+      "advanced": {
+        "name": "Connect Pro",
+        "tier": "Avançado",
+        "summary": "Tudo do Completo + páginas conforme o briefing + robô WhatsApp.",
+        "includes": [
+          "Tudo do Completo",
+          "Páginas conforme briefing e prazo acordados",
+          "Robô WhatsApp: primeira resposta, vitrine/cardápio, handoff humano"
+        ],
+        "excludes": [
+          "Integrações profundas ERP/CRM (salvo acordo)",
+          "Campanhas pagas",
+          "Gestão contínua de redes"
+        ],
+        "waMessage": "Olá! Quero o pacote Avançado no preço de lançamento (R$ 990)."
+      }
+    },
+    "includesLabel": "Inclui",
+    "excludesLabel": "Não inclui"
+  },
+  "how": {
+    "eyebrow": "Como funciona",
+    "title": "Três passos. Sem surpresa.",
+    "steps": {
+      "brief": {
+        "title": "Briefing",
+        "body": "Alinhamos escopo, páginas e prazo no WhatsApp — antes de começar."
+      },
+      "build": {
+        "title": "Entrega no prazo",
+        "body": "Construímos e publicamos no prazo combinado. Pontualidade é regra."
+      },
+      "connect": {
+        "title": "Canais ligados",
+        "body": "Site, Google e WhatsApp passam a conversar — o cliente encontra o caminho."
+      }
+    }
+  },
+  "values": {
+    "eyebrow": "Marca",
+    "title": "O que não negociamos",
+    "missionLabel": "Missão",
+    "mission": "Conectar a presença digital de PME em uma entrega clara, no prazo.",
+    "visionLabel": "Visão",
+    "vision": "Muitas conexões no mercado internacional de tecnologia.",
+    "items": {
+      "onTime": {
+        "title": "Pontualidade",
+        "body": "Nunca entregamos fora do prazo."
+      },
+      "direct": {
+        "title": "Direto",
+        "body": "Sem teatro de agência. WhatsApp é o canal oficial."
+      },
+      "standard": {
+        "title": "Padrão alto",
+        "body": "UX, host e domínio com acabamento profissional."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Perguntas diretas",
+    "items": [
+      {
+        "q": "É projeto único ou mensalidade?",
+        "a": "Projeto único, preço fechado."
+      },
+      {
+        "q": "Vocês atrasam?",
+        "a": "Não. Pontualidade é regra."
+      },
+      {
+        "q": "Tem portfolio?",
+        "a": "Estamos no início da marca; o site vende método e pacotes — sem cases inventados."
+      },
+      {
+        "q": "O site sai em outros idiomas?",
+        "a": "O nosso já nasce em PT e EN; sites de clientes sob demanda."
+      },
+      {
+        "q": "Por que o preço está mais baixo?",
+        "a": "Lançamento da marca: mesmo escopo, preço promocional por tempo limitado."
+      },
+      {
+        "q": "O que o robô WhatsApp faz no Avançado?",
+        "a": "Responde a primeira pergunta, envia cardápio/vitrine e encaminha para atendente quando chega no fechamento."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Pronto para conectar?",
+    "body": "Escolha um pacote ou peça orientação — fechamos escopo e prazo no WhatsApp.",
+    "cta": "Abrir WhatsApp",
+    "ctaMessage": "Olá! Quero escolher um pacote da Connect Stack."
+  },
+  "footer": {
+    "tagline": "Três pacotes. Uma entrega.",
+    "contact": "WhatsApp",
+    "localeLabel": "Idioma",
+    "rights": "Connect Stack"
+  }
+}
