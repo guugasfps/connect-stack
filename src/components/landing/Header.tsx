@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { Logo } from "@/components/brand/Logo";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { LocaleSwitcher } from "@/components/ui/LocaleSwitcher";
 
@@ -10,12 +11,7 @@ export function Header() {
   return (
     <header className="absolute inset-x-0 top-0 z-20">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5 md:px-8">
-        <a
-          href="#top"
-          className="font-display text-sm font-bold tracking-[0.14em] text-paper uppercase"
-        >
-          Connect Stack
-        </a>
+        <Logo />
         <nav className="hidden items-center gap-7 text-sm text-mist md:flex">
           <a href="#method" className="hover:text-accent transition">
             {t("method")}
