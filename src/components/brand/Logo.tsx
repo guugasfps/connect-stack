@@ -1,4 +1,4 @@
-type Props = {
+﻿type Props = {
   className?: string;
   showWordmark?: boolean;
   href?: string;
@@ -13,12 +13,12 @@ export function Logo({
     <a
       href={href}
       className={`inline-flex items-center gap-2.5 text-paper transition hover:opacity-90 ${className}`}
-      aria-label="Connect Stack"
+      aria-label="Connect Code"
     >
       <Mark className="h-8 w-8 shrink-0" />
       {showWordmark ? (
         <span className="font-display text-sm font-bold tracking-[0.14em] uppercase">
-          Connect Stack
+          Connect Code
         </span>
       ) : null}
     </a>

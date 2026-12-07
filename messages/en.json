@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Connect Stack — Three packages. One delivery.",
+    "title": "Connect Code — Three packages. One delivery.",
     "description": "Website, Google and WhatsApp connected for small and medium businesses — fixed price, on-time delivery. One-time project via WhatsApp."
   },
   "nav": {
@@ -10,11 +10,11 @@
     "cta": "Chat on WhatsApp"
   },
   "hero": {
-    "brand": "Connect Stack",
+    "brand": "Connect Code",
     "tagline": "Three packages. One delivery.",
     "sub": "Website, Google and WhatsApp connected — fixed price, on-time delivery.",
     "cta": "Chat on WhatsApp",
-    "ctaMessage": "Hi! I’d like to learn more about Connect Stack."
+    "ctaMessage": "Hi! I’d like to learn more about Connect Code."
   },
   "problem": {
     "eyebrow": "The problem",
@@ -24,7 +24,7 @@
   "method": {
     "eyebrow": "The method",
     "title": "One delivery. Channels linked.",
-    "body": "Connect Stack links what matters in one project: clear presence, the right CTA, pages your business needs. No open-ended quotes. No delays.",
+    "body": "Connect Code links what matters in one project: clear presence, the right CTA, pages your business needs. No open-ended quotes. No delays.",
     "points": {
       "presence": {
         "title": "Clear presence",
@@ -174,12 +174,12 @@
     "title": "Ready to connect?",
     "body": "Pick a package or ask for guidance — we lock scope and deadline on WhatsApp.",
     "cta": "Open WhatsApp",
-    "ctaMessage": "Hi! I want to choose a Connect Stack package."
+    "ctaMessage": "Hi! I want to choose a Connect Code package."
   },
   "footer": {
     "tagline": "Three packages. One delivery.",
     "contact": "WhatsApp",
     "localeLabel": "Language",
-    "rights": "Connect Stack"
+    "rights": "Connect Code"
   }
 }

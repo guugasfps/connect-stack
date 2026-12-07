@@ -1,6 +1,6 @@
-# Connect Stack
+﻿# Connect Code
 
-Landing institucional da Connect Stack — presença digital conectada para PME.
+Landing institucional da Connect Code — presença digital conectada para PME.
 
 **Tagline:** Três pacotes. Uma entrega. / Three packages. One delivery.
 
