@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Connect Stack — Três pacotes. Uma entrega.",
-    "description": "Site, Google e WhatsApp conectados para PME — preço fechado, prazo cumprido. Projeto único via WhatsApp."
+    "description": "Site, Google e WhatsApp conectados para pequenas e médias empresas — preço fechado, prazo cumprido. Projeto único via WhatsApp."
   },
   "nav": {
     "packages": "Pacotes",
@@ -91,7 +91,6 @@
           "Robô WhatsApp: primeira resposta, vitrine/cardápio, handoff humano"
         ],
         "excludes": [
-          "Integrações profundas ERP/CRM (salvo acordo)",
           "Campanhas pagas",
           "Gestão contínua de redes"
         ],
@@ -121,9 +120,9 @@
   },
   "values": {
     "eyebrow": "Marca",
-    "title": "O que não negociamos",
+    "title": "O que nos guia",
     "missionLabel": "Missão",
-    "mission": "Conectar a presença digital de PME em uma entrega clara, no prazo.",
+    "mission": "Conectar a presença digital de pequenas e médias empresas em uma entrega clara, no prazo.",
     "visionLabel": "Visão",
     "vision": "Muitas conexões no mercado internacional de tecnologia.",
     "items": {

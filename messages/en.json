@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Connect Stack — Three packages. One delivery.",
-    "description": "Website, Google and WhatsApp connected for SMBs — fixed price, on-time delivery. One-time project via WhatsApp."
+    "description": "Website, Google and WhatsApp connected for small and medium businesses — fixed price, on-time delivery. One-time project via WhatsApp."
   },
   "nav": {
     "packages": "Packages",
@@ -91,7 +91,6 @@
           "WhatsApp bot: first reply, menu/catalog, handoff to a person"
         ],
         "excludes": [
-          "Deep ERP/CRM integrations (unless agreed)",
           "Paid ads",
           "Ongoing social management"
         ],
@@ -121,9 +120,9 @@
   },
   "values": {
     "eyebrow": "Brand",
-    "title": "What we don’t negotiate",
+    "title": "What guides us",
     "missionLabel": "Mission",
-    "mission": "Connect SMBs’ digital presence in one clear, on-time delivery.",
+    "mission": "Connect the digital presence of small and medium businesses in one clear, on-time delivery.",
     "visionLabel": "Vision",
     "vision": "Many connections across the international technology market.",
     "items": {
