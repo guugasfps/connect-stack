@@ -13,47 +13,61 @@ export default function AppleIcon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#071018",
+          background: "#050B10",
           borderRadius: 40,
         }}
       >
         <svg width="120" height="120" viewBox="0 0 64 64">
-          <circle cx="18" cy="20" r="5.5" fill="#3ecfbf" />
-          <circle cx="46" cy="20" r="5.5" fill="#c9d8e0" />
-          <circle cx="18" cy="44" r="5.5" fill="#8aa0ad" />
-          <circle cx="46" cy="44" r="5.5" fill="#3ecfbf" />
-          <circle
-            cx="32"
-            cy="32"
-            r="6.5"
+          <path
+            d="M32 34 C26 28 18 20 14 12"
             fill="none"
-            stroke="#3ecfbf"
-            strokeWidth="2.5"
+            stroke="#F59E0B"
+            strokeWidth="2.4"
+            strokeLinecap="round"
           />
           <path
-            d="M22.5 23.5 L27.5 28.5"
-            stroke="#3ecfbf"
+            d="M32 34 C38 27 46 18 50 12"
+            fill="none"
+            stroke="#FB923C"
             strokeWidth="2.2"
             strokeLinecap="round"
           />
           <path
-            d="M41.5 23.5 L36.5 28.5"
-            stroke="#8aa0ad"
+            d="M32 34 C40 33 48 34 54 36"
+            fill="none"
+            stroke="#F59E0B"
+            strokeWidth="2.1"
+            strokeLinecap="round"
+          />
+          <path
+            d="M32 34 C38 42 44 50 48 54"
+            fill="none"
+            stroke="#EA580C"
             strokeWidth="2.2"
             strokeLinecap="round"
           />
           <path
-            d="M22.5 40.5 L27.5 35.5"
-            stroke="#8aa0ad"
-            strokeWidth="2.2"
+            d="M32 34 C24 42 18 48 14 52"
+            fill="none"
+            stroke="#F59E0B"
+            strokeWidth="2.1"
             strokeLinecap="round"
           />
           <path
-            d="M41.5 40.5 L36.5 35.5"
-            stroke="#3ecfbf"
+            d="M32 34 C22 32 14 30 10 28"
+            fill="none"
+            stroke="#FB923C"
             strokeWidth="2.2"
             strokeLinecap="round"
           />
+          <circle cx="14" cy="12" r="3.1" fill="#2DD4BF" />
+          <circle cx="50" cy="12" r="3" fill="#38BDF8" />
+          <circle cx="54" cy="36" r="2.8" fill="#14B8A6" />
+          <circle cx="48" cy="54" r="2.9" fill="#22D3EE" />
+          <circle cx="14" cy="52" r="2.8" fill="#2DD4BF" />
+          <circle cx="10" cy="28" r="2.9" fill="#38BDF8" />
+          <circle cx="32" cy="34" r="5.6" fill="#F59E0B" />
+          <circle cx="32" cy="34" r="2.2" fill="#FFF7ED" />
         </svg>
       </div>
     ),

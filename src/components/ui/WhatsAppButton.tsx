@@ -9,7 +9,7 @@ type Props = {
 
 const variants = {
   primary:
-    "bg-accent text-ink hover:bg-[color-mix(in_srgb,var(--accent)_88%,white)] shadow-[0_0_0_1px_rgba(62,207,191,0.35)]",
+    "bg-accent text-ink hover:bg-[color-mix(in_srgb,var(--accent)_88%,white)] shadow-[0_0_0_1px_color-mix(in_srgb,var(--accent)_40%,transparent)]",
   secondary:
     "bg-transparent text-paper border border-[color-mix(in_srgb,var(--accent)_45%,transparent)] hover:border-accent hover:text-accent",
   ghost:

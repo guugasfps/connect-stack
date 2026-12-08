@@ -1,17 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --ink: #071018;
-  --ink-soft: #0d1a24;
+  /* Connect Code — neuron brand: amber hub + teal/blue network */
+  --ink: #050b10;
+  --ink-soft: #0b1520;
   --panel: #112433;
   --line: rgba(160, 210, 220, 0.16);
   --mist: #c9d8e0;
   --fog: #8aa0ad;
   --paper: #e8f1f4;
-  --accent: #3ecfbf;
-  --accent-deep: #1fa896;
-  --accent-glow: rgba(62, 207, 191, 0.28);
-  --warn-soft: #f0c674;
+  --accent: #2dd4bf;
+  --accent-deep: #14b8a6;
+  --accent-glow: rgba(45, 212, 191, 0.28);
+  --ember: #f59e0b;
+  --ember-deep: #ea580c;
+  --ember-glow: rgba(245, 158, 11, 0.26);
+  --signal: #38bdf8;
+  --warn-soft: #fbbf24;
   --danger-soft: #e8897a;
 
   --background: var(--ink);
@@ -33,6 +38,9 @@
   --color-paper: var(--paper);
   --color-accent: var(--accent);
   --color-accent-deep: var(--accent-deep);
+  --color-ember: var(--ember);
+  --color-ember-deep: var(--ember-deep);
+  --color-signal: var(--signal);
   --font-sans: var(--font-body);
   --font-display: var(--font-display);
 }
@@ -65,10 +73,11 @@ body {
 
 .atmosphere {
   background:
-    radial-gradient(1200px 700px at 12% -10%, rgba(62, 207, 191, 0.18), transparent 55%),
-    radial-gradient(900px 600px at 88% 8%, rgba(56, 120, 160, 0.22), transparent 50%),
+    radial-gradient(1100px 640px at 14% -8%, rgba(45, 212, 191, 0.16), transparent 55%),
+    radial-gradient(820px 520px at 86% 6%, rgba(56, 189, 248, 0.16), transparent 52%),
+    radial-gradient(640px 420px at 48% 18%, rgba(245, 158, 11, 0.12), transparent 58%),
     radial-gradient(700px 500px at 50% 100%, rgba(20, 70, 90, 0.35), transparent 60%),
-    linear-gradient(165deg, #061018 0%, #0a1822 42%, #09141c 100%);
+    linear-gradient(165deg, #050b10 0%, #0a1822 42%, #09141c 100%);
 }
 
 .grid-veil {
