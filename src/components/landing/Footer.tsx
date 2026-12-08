@@ -20,7 +20,7 @@ export function Footer() {
             href={whatsappUrl(hero("ctaMessage"))}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm text-mist transition hover:text-accent"
+            className="text-sm text-mist transition hover:text-signal"
           >
             {t("contact")}: {WHATSAPP_DISPLAY}
           </a>

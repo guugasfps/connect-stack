@@ -35,8 +35,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: t("title"),
     description: t("description"),
     icons: {
-      icon: [{ url: "/brand/favicon.svg", type: "image/svg+xml" }],
-      apple: [{ url: "/apple-icon" }],
+      icon: [
+        { url: "/brand/favicon.png", type: "image/png", sizes: "32x32" },
+        { url: "/brand/logo-mark.webp", type: "image/webp" },
+      ],
+      apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
     },
     openGraph: {
       title: t("title"),

@@ -13,13 +13,13 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5 md:px-8">
         <Logo />
         <nav className="hidden items-center gap-7 text-sm text-mist md:flex">
-          <a href="#method" className="hover:text-accent transition">
+          <a href="#method" className="hover:text-signal transition">
             {t("method")}
           </a>
-          <a href="#packages" className="hover:text-accent transition">
+          <a href="#packages" className="hover:text-signal transition">
             {t("packages")}
           </a>
-          <a href="#faq" className="hover:text-accent transition">
+          <a href="#faq" className="hover:text-signal transition">
             {t("faq")}
           </a>
         </nav>
