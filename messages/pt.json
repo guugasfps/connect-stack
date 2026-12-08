@@ -4,9 +4,10 @@
     "description": "Site, Google e WhatsApp conectados para pequenas e médias empresas — preço fechado, prazo cumprido. Projeto único via WhatsApp."
   },
   "nav": {
-    "packages": "Pacotes",
+    "values": "Marca",
+    "how": "Como funciona",
     "method": "Método",
-    "faq": "FAQ",
+    "packages": "Pacotes",
     "cta": "Falar no WhatsApp"
   },
   "hero": {

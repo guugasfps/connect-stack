@@ -4,9 +4,10 @@
     "description": "Website, Google and WhatsApp connected for small and medium businesses — fixed price, on-time delivery. One-time project via WhatsApp."
   },
   "nav": {
-    "packages": "Packages",
+    "values": "Brand",
+    "how": "How it works",
     "method": "Method",
-    "faq": "FAQ",
+    "packages": "Packages",
     "cta": "Chat on WhatsApp"
   },
   "hero": {
