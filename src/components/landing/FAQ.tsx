@@ -9,7 +9,7 @@ export function FAQ() {
   return (
     <section id="faq" className="relative border-t border-line py-20 md:py-28">
       <div className="mx-auto max-w-3xl px-5 md:px-8">
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">
+        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-signal">
           {t("eyebrow")}
         </p>
         <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-paper md:text-4xl">

@@ -9,11 +9,11 @@ type Props = {
 
 const variants = {
   primary:
-    "bg-accent text-ink hover:bg-[color-mix(in_srgb,var(--accent)_88%,white)] shadow-[0_0_0_1px_rgba(62,207,191,0.35)]",
+    "bg-ember text-ink hover:bg-[color-mix(in_srgb,var(--ember)_86%,white)] shadow-[0_0_24px_color-mix(in_srgb,var(--ember-glow)_80%,transparent)]",
   secondary:
-    "bg-transparent text-paper border border-[color-mix(in_srgb,var(--accent)_45%,transparent)] hover:border-accent hover:text-accent",
+    "bg-transparent text-paper border border-[color-mix(in_srgb,var(--signal)_40%,transparent)] hover:border-signal hover:text-signal",
   ghost:
-    "bg-transparent text-mist hover:text-accent underline-offset-4 hover:underline",
+    "bg-transparent text-mist hover:text-signal underline-offset-4 hover:underline",
 };
 
 export function WhatsAppButton({

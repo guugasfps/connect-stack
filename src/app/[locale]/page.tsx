@@ -2,10 +2,10 @@ import { setRequestLocale } from "next-intl/server";
 import { Header } from "@/components/landing/Header";
 import { Hero } from "@/components/landing/Hero";
 import { Problem } from "@/components/landing/Problem";
+import { Values } from "@/components/landing/Values";
+import { HowItWorks } from "@/components/landing/HowItWorks";
 import { Method } from "@/components/landing/Method";
 import { Packages } from "@/components/landing/Packages";
-import { HowItWorks } from "@/components/landing/HowItWorks";
-import { Values } from "@/components/landing/Values";
 import { FAQ } from "@/components/landing/FAQ";
 import { FinalCTA } from "@/components/landing/FinalCTA";
 import { Footer } from "@/components/landing/Footer";
@@ -23,10 +23,10 @@ export default async function HomePage({ params }: Props) {
       <Header />
       <Hero />
       <Problem />
+      <Values />
+      <HowItWorks />
       <Method />
       <Packages />
-      <HowItWorks />
-      <Values />
       <FAQ />
       <FinalCTA />
       <Footer />
