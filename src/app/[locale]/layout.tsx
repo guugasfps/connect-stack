@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     icons: {
       icon: [
         { url: "/brand/favicon.png", type: "image/png", sizes: "32x32" },
-        { url: "/brand/logo-mark.webp", type: "image/webp" },
+        { url: "/brand/logo-mark.png", type: "image/png" },
       ],
       apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
     },

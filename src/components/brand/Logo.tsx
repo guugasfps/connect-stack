@@ -18,11 +18,11 @@ export function Logo({
       aria-label="Connect Code"
     >
       <Image
-        src="/brand/logo-mark.webp"
+        src="/brand/logo-mark.png"
         alt=""
         width={72}
         height={72}
-        className="h-9 w-9 shrink-0 object-contain"
+        className="h-9 w-9 shrink-0 bg-transparent object-contain"
         priority
       />
       {showWordmark ? (
@@ -44,11 +44,11 @@ export function LogoFull({
 }) {
   return (
     <Image
-      src="/brand/logo-full.webp"
+      src="/brand/logo-full.png"
       alt="Connect Code — Sites · Chatbots · Conexões inteligentes"
       width={1024}
       height={1024}
-      className={`h-auto object-contain ${className}`}
+      className={`h-auto bg-transparent object-contain ${className}`}
       priority={priority}
     />
   );
@@ -57,11 +57,11 @@ export function LogoFull({
 export function Mark({ className = "h-8 w-8" }: { className?: string }) {
   return (
     <Image
-      src="/brand/logo-mark.webp"
+      src="/brand/logo-mark.png"
       alt=""
       width={72}
       height={72}
-      className={`object-contain ${className}`}
+      className={`bg-transparent object-contain ${className}`}
       aria-hidden
     />
   );
